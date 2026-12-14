@@ -1,34 +1,24 @@
 
-# CareerPath AI
+## AI Engine Modules
 
-An AI-powered career guidance and placement preparation platform for engineering and computer science students.
+1. Career Recommendation Engine
+   - Uses cosine similarity to rank career roles.
 
-## Objective
+2. Skill Gap Analysis
+   - Identifies the difference between current and required skill levels.
 
-To help students identify suitable IT career paths, analyse skill gaps and follow personalised placement preparation roadmaps.
+3. Personalised Learning Roadmap
+   - Recommends learning resources based on skill gaps.
 
-## Technology Stack
+4. Integrated CareerPath AI Application
+   - Combines all three modules into one Python application.
 
-- React.js
-- Node.js
-- Express.js
-- Python
+## Current Development Status
 
-## Project Modules
+- Days 1–2: Project setup and documentation
+- Day 3: Product recommendation practical
+- Day 4: Career recommendation engine
+- Day 5: Skill gap analysis
+- Day 6: Personalised learning roadmap
+- Day 7: Integration and testing
 
-- Student Profile
-- Skill Assessment
-- Career Recommendation
-- Skill Gap Analysis
-- Learning Roadmap
-- Progress Tracking
-
-## Development Status
-
-Day 1: Project structure and GitHub setup completed.
-
-Day 2: Project definition and system documentation.
-
-## Project Status
-
-Under Development.
