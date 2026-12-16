@@ -1,0 +1,60 @@
+
+.assessment-container {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  color: #f8fafc;
+}
+
+.assessment-container h1 {
+  text-align: center;
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+.assessment-container p {
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 35px;
+}
+
+.skill-field {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.skill-field label {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.skill-field input {
+  width: 100px;
+  padding: 10px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  background: #0f172a;
+  color: white;
+  font-size: 16px;
+}
+
+.assessment-container button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background: #0284c7;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.assessment-container button:hover {
+  background: #0369a1;
+}
